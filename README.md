@@ -1,8 +1,6 @@
 # Hospital_Emergency_Room_Dashboard
 An interactive Excel dashboard designed to monitor emergency room performance, patient flow, wait times, admissions, and satisfaction metrics. It transforms healthcare data into actionable insights using Pivot Tables, Charts, and Slicers for effective decision-making.
 
-# Hospital Emergency Room Dashboard
-
 ## Project Overview
 This project presents an interactive Hospital Emergency Room Dashboard developed in Microsoft Excel. The dashboard helps analyze patient visits, waiting times, admission status, satisfaction scores, demographics, and department referrals to support data-driven healthcare decisions.
 
